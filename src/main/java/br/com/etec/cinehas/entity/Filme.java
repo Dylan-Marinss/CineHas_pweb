@@ -38,6 +38,7 @@ public class Filme {
         @Column(name = "NR_PRECO")
         private Double preco;
 
+
         //Relacionamento One To One
         /*Class Telefone{
         * @id

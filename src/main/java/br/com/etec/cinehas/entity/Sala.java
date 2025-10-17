@@ -18,4 +18,5 @@ public class Sala {
     @Column(name = "NR_PRECO")
     private double preco;
 
+
 }
