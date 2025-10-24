@@ -13,9 +13,9 @@ import java.time.LocalTime;
 @Table(name = "TBL_SESSAO")
 public class Sessao {
     @Id
-    @Column(name = "ID_SESSAO")
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Integer id;
+    @Column(name = "ID_SESSAO")
+    private Long id;
     @Column(name = "DT_DATA")
     private LocalDate data;
     @Column(name = "HR_HORARIO")
@@ -24,12 +24,12 @@ public class Sessao {
     private Double preco;
 
     @ManyToOne
-    @JoinColumn(name ="ID_FILME")
-    private Filme filme; //Faz relacao entre atributos
+    @JoinColumn(name = "ID_SALA")
+    private Sala sala;
 
     @ManyToOne
-    @JoinColumn(name = "ID_SESSAO")
-    private Sala sala;
+    @JoinColumn(name = "ID_FILME")
+    private Filme filme;
 
 
 }

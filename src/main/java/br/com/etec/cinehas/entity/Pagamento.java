@@ -24,8 +24,8 @@ public class Pagamento {
     @OneToOne
     @JoinColumn(name = "ID_PEDIDO")
     private Pedido pedido;
-    @OneToOne
-    @JoinColumn(name = "TBL_FORMA_PAGAMENTO")
+    @ManyToOne
+    @JoinColumn(name = "ID_FORMA_PAGAMENTO")
     private FormaPagamento formaPagamento;
 
 }

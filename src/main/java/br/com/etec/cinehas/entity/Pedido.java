@@ -23,11 +23,10 @@ public class Pedido {
     @Enumerated(EnumType.STRING)
     private StatusPedidoEnum status;
 
-    @ManyToOne
+    @ManyToMany
     @JoinTable(name = "TBL_REL_PEDIDO_INGRESSO",
-            joinColumns = @JoinColumn(name = "ID_PEDIDO"), inverseJoinColumns =
-            @JoinColumn (name = "ID_INGRESSO"))
-
+            joinColumns = @JoinColumn(name = "ID_PEDIDO"),
+            inverseJoinColumns = @JoinColumn(name = "ID_INGRESSO"))
     private List<Ingresso> ingressos;
 
 }

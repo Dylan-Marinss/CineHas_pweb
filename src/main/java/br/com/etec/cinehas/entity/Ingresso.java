@@ -12,27 +12,22 @@ import lombok.Setter;
 @Table(name = "TBL_INGRESSO")
 
 public class Ingresso {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "ID_INGRESSO")
-    private Long id;
+    private Integer id;
     @Column(name = "NR_PRECO")
-    private double preco;
-
+    private Double preco;
     @Enumerated(EnumType.STRING)
     @Column(name = "TP_INGRESSO")
     private TipoIngressoEnum tipo;
 
-
-    @OneToOne
+    @ManyToOne
     @JoinColumn(name = "ID_ASSENTO")
-    private  Assento assento;
+    private Assento assento;
 
-    @OneToOne
+    @ManyToOne
     @JoinColumn(name = "ID_SESSAO")
     private Sessao sessao;
-
-
-
-
 }

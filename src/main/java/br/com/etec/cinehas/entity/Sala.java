@@ -8,15 +8,15 @@ import lombok.Setter;
 @Setter
 @Entity
 @Table(name = "TBL_SALA")
-public class Sala {
-    @Id //Esse campo é a chave primária na tabela
+public class Sala
+{
+    @Id //esse campo é a chave-primaria na tabela
     @Column(name = "ID_SALA")
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Integer id;
+    private Long id;
     @Column(name = "TX_NOME")
     private String nome;
     @Column(name = "NR_PRECO")
     private double preco;
-
 
 }

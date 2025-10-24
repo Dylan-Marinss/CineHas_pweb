@@ -8,12 +8,15 @@ import lombok.Setter;
 @Setter
 @Entity
 @Table(name = "TBL_DADOS_PAGAMENTO")
-public class DadosPagamento {
+public class DadosPagamento
+{
     @Id
-    @GeneratedValue(strategy= GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "ID_DADOS_PAGAMENTO")
     private Long id;
-    @ManyToOne
-    @Column(name = "ID_PAGAMENTO")
+
+    @OneToOne
+    @JoinColumn(name = "ID_PAGAMENTO")
     private Pagamento pagamento;
+
 }
